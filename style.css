@@ -1,0 +1,15 @@
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: red;
+}
+
+a {
+    color: cyan;
+    font-size: 20px;
+}
